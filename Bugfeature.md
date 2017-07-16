@@ -14,7 +14,10 @@ preButtonState einsetzen und mit ButtonState vergleichen
 ## Autor
 Hao Wen
 ## Modul
-
+Increasing Difficulty
 ## Beschreibung des Fehlers
-
+Das Arduino unterstützt Multi-Loops nicht.
 ## Wie ist der Fehler zu reproduzieren
+commit 241db170a9cf2288d590579691f527dbcd3821d0
+
+Nur eine Stufe einsetzen, aber mit aufsteigender Schwierigkeit
